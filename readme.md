@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project explores the relationship between Bitcoin market sentiment and trader performance using Hyperliquid trading data and the Fear & Greed Index.
+This project explores the relationship between Bitcoin market sentiment and trader performance using Hyperliquid trading data and the Fear & Greed Index
 
 ## Technologies Used
 
