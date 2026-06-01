@@ -41,4 +41,4 @@ This project explores the relationship between Bitcoin market sentiment and trad
 
 ## Author
 
-Your Name
+Nirtika Satpathy
